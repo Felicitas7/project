@@ -1,0 +1,94 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: hsl(217, 54%, 11%);
+    font-size: 18px;
+    font-family: "Outfit", sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-self: center;
+    justify-content: center;
+}
+
+.card {
+    background-color: hsl(216, 50%, 16%);
+    padding: 20px;
+    border-radius: 20px;
+    width: fit-content;
+    margin: auto;
+}
+
+.card .image-equilibrum {
+    width: 300px;
+    height: 300px;
+    border-radius: 10px;
+}
+
+.card h1 {
+    color: white;
+}
+
+.card .desc {
+    margin-block: 20px;
+    color: white;
+    width: 300px;
+    opacity: 0.6;
+}
+
+.card .amount-and-time {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.card .amount {
+    color: #00fff7;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.card .time {
+    color: #8bacda;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.card hr {
+    opacity: 0.3;
+    margin-block: 30px;
+}
+
+.card .created-by {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.card .created-by img {
+    width: 40px;
+    height: 40px;
+    border: 1px solid white;
+    border-radius: 100%;
+}
+
+.card .created-by p {
+    color: #8bacda;
+}
+
+.card .created-by .name {
+    color: white;
+    opacity: 1;
+}
+
+.attribution {
+    font-size: 11px;
+    text-align: center;
+}
+
+.attribution a {
+    color: hsl(228, 45%, 44%); }

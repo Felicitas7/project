@@ -1,0 +1,77 @@
+/* Group 26855 */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: poppins, sans-serif;
+}
+body {
+  background-color: #ffffff;
+  padding: 20px;
+  color: #111;
+}
+.box {
+  width: 1517;
+  height: 1001;
+  top: -22px;
+  left: -39px;
+}
+.login {
+  position: absolute;
+  width: 214;
+  height: 60;
+  top: 40px;
+  left: 1005px;
+  border-radius: 20px;
+  color: #cbffd0;
+}
+.signup {
+  /* Group 26856 */
+
+  position: absolute;
+  width: 214px;
+  height: 60px;
+  left: 1202px;
+  top: 40px;
+  color: #26a69a;
+}
+.phone {
+  width: 161.7200927734375;
+  height: 184.49755859375;
+  top: 624.36px;
+  left: 951.42px;
+}
+.macbook {
+  width: 969;
+  height: 727.1376342773438;
+  top: 298px;
+  left: 677px;
+}
+.logo {
+  height: 40px;
+}
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 30px;
+  background-color: #fff;
+}
+.flag {
+  /* Frame 176 */
+
+  position: absolute;
+  width: 253px;
+  height: 170px;
+  left: -33px;
+  top: -25px;
+}
+.action button {
+  /* Actions */
+
+  position: absolute;
+  width: 465.34px;
+  height: 70px;
+  left: 46px;
+  top: 720px;
+}
